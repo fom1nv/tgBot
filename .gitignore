@@ -1,0 +1,11 @@
+
+beauty_bot
+*.exe
+
+
+*.db
+*.sqlite
+
+
+.env
+config.yaml
