@@ -1,0 +1,97 @@
+2026/03/26 12:23:12 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:23:12 main.go:56: ⏰ Ротация логов через 11.613260894277778 часов
+2026/03/26 12:23:22 main.go:128: Ошибка Bot API:Post "https://api.telegram.org/bot8671567619:AAF0UfeaGAsAdC2w1kAFwa6LH8Lbcgbmg-s/getMe": net/http: TLS handshake timeout
+2026/03/26 12:24:23 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:24:23 main.go:56: ⏰ Ротация логов через 11.593342873833333 часов
+2026/03/26 12:24:59 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:24:59 main.go:56: ⏰ Ротация логов через 11.583559089 часов
+2026/03/26 12:24:59 scheduler.go:23: Фоновые задачи (отзывы и подписки) запущены
+2026/03/26 12:25:00 booking.go:36: ✅ Создано слотов: 0
+2026/03/26 12:25:00 main.go:148: ✅ Слоты на 21 день созданы
+2026/03/26 12:25:00 main.go:164: ✅ Бот запущен! Имя: petSilentAlertBot
+2026/03/26 12:26:21 bot.go:351: 🔔 Callback received: view_stats
+2026/03/26 12:26:24 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:26:28 bot.go:351: 🔔 Callback received: reset_finance
+2026/03/26 12:26:29 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:26:33 bot.go:351: 🔔 Callback received: reset_finance
+2026/03/26 12:26:40 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:35:04 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:35:04 main.go:56: ⏰ Ротация логов через 11.415398991916666 часов
+2026/03/26 12:35:16 main.go:128: Ошибка Bot API:Post "https://api.telegram.org/bot8671567619:AAF0UfeaGAsAdC2w1kAFwa6LH8Lbcgbmg-s/getMe": dial tcp: lookup api.telegram.org: no such host
+2026/03/26 12:35:52 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:35:52 main.go:56: ⏰ Ротация логов через 11.40198090638889 часов
+2026/03/26 12:36:04 main.go:128: Ошибка Bot API:Post "https://api.telegram.org/bot8671567619:AAF0UfeaGAsAdC2w1kAFwa6LH8Lbcgbmg-s/getMe": dial tcp: lookup api.telegram.org: no such host
+2026/03/26 12:39:21 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:39:21 main.go:56: ⏰ Ротация логов через 11.343994327444445 часов
+2026/03/26 12:41:21 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:41:21 main.go:56: ⏰ Ротация логов через 11.310606415694444 часов
+2026/03/26 12:41:22 scheduler.go:23: Фоновые задачи (отзывы и подписки) запущены
+2026/03/26 12:41:23 booking.go:36: ✅ Создано слотов: 0
+2026/03/26 12:41:23 main.go:148: ✅ Слоты на 21 день созданы
+2026/03/26 12:41:23 main.go:164: ✅ Бот запущен! Имя: petSilentAlertBot
+2026/03/26 12:41:42 bot.go:351: 🔔 Callback received: select_service_manicure
+2026/03/26 12:41:42 sqlite.go:285: 📅 Запрашиваем слоты на 14 дней (VIP: false)
+2026/03/26 12:41:42 sqlite.go:302: 📅 Найдено свободных слотов: 182
+2026/03/26 12:41:44 bot.go:351: 🔔 Callback received: select_date_manicure_2026-03-26
+2026/03/26 12:41:44 bot.go:883: ⏰ showTimes: serviceType=manicure, dateStr=2026-03-26
+2026/03/26 12:41:45 bot.go:351: 🔔 Callback received: book_slot_manicure_1
+2026/03/26 12:42:17 bot.go:351: 🔔 Callback received: admin_confirm_prepayment_4
+2026/03/26 12:42:40 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:42:50 bot.go:351: 🔔 Callback received: select_service_manicure
+2026/03/26 12:42:50 sqlite.go:285: 📅 Запрашиваем слоты на 21 дней (VIP: true)
+2026/03/26 12:42:50 sqlite.go:302: 📅 Найдено свободных слотов: 271
+2026/03/26 12:42:52 bot.go:351: 🔔 Callback received: select_date_manicure_2026-03-26
+2026/03/26 12:42:52 bot.go:883: ⏰ showTimes: serviceType=manicure, dateStr=2026-03-26
+2026/03/26 12:43:01 bot.go:351: 🔔 Callback received: book_slot_manicure_7
+2026/03/26 12:43:17 bot.go:999: 🔍 isPortfolioAddActive: admin_id=7174341424, active=0, err=<nil>
+2026/03/26 12:43:18 bot.go:351: 🔔 Callback received: admin_confirm_prepayment_5
+2026/03/26 12:43:46 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:44:15 bot.go:351: 🔔 Callback received: reset_finance
+2026/03/26 12:44:19 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:44:22 bot.go:351: 🔔 Callback received: reset_finance
+2026/03/26 12:44:31 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:44:48 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:44:48 main.go:56: ⏰ Ротация логов через 11.253075439055555 часов
+2026/03/26 12:44:49 scheduler.go:23: Фоновые задачи (отзывы и подписки) запущены
+2026/03/26 12:44:50 booking.go:36: ✅ Создано слотов: 273
+2026/03/26 12:44:50 main.go:148: ✅ Слоты на 21 день созданы
+2026/03/26 12:44:50 main.go:164: ✅ Бот запущен! Имя: petSilentAlertBot
+2026/03/26 12:45:09 bot.go:351: 🔔 Callback received: select_service_manicure
+2026/03/26 12:45:09 sqlite.go:285: 📅 Запрашиваем слоты на 14 дней (VIP: false)
+2026/03/26 12:45:09 sqlite.go:302: 📅 Найдено свободных слотов: 182
+2026/03/26 12:45:10 bot.go:351: 🔔 Callback received: select_date_manicure_2026-03-26
+2026/03/26 12:45:10 bot.go:883: ⏰ showTimes: serviceType=manicure, dateStr=2026-03-26
+2026/03/26 12:45:15 bot.go:351: 🔔 Callback received: book_slot_manicure_7
+2026/03/26 12:45:23 bot.go:999: 🔍 isPortfolioAddActive: admin_id=7174341424, active=0, err=sql: no rows in result set
+2026/03/26 12:45:25 bot.go:351: 🔔 Callback received: admin_confirm_prepayment_1
+2026/03/26 12:46:45 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:47:05 bot.go:351: 🔔 Callback received: select_service_manicure
+2026/03/26 12:47:05 sqlite.go:285: 📅 Запрашиваем слоты на 14 дней (VIP: false)
+2026/03/26 12:47:05 sqlite.go:302: 📅 Найдено свободных слотов: 181
+2026/03/26 12:47:07 bot.go:351: 🔔 Callback received: select_date_manicure_2026-03-26
+2026/03/26 12:47:07 bot.go:883: ⏰ showTimes: serviceType=manicure, dateStr=2026-03-26
+2026/03/26 12:47:08 bot.go:351: 🔔 Callback received: book_slot_manicure_1
+2026/03/26 12:47:14 bot.go:999: 🔍 isPortfolioAddActive: admin_id=7174341424, active=0, err=sql: no rows in result set
+2026/03/26 12:47:16 bot.go:351: 🔔 Callback received: admin_confirm_prepayment_2
+2026/03/26 12:47:31 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:47:34 bot.go:351: 🔔 Callback received: reset_finance
+2026/03/26 12:47:35 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:55:59 main.go:95: 🚀 Запуск бота...
+2026/03/26 12:56:00 main.go:56: ⏰ Ротация логов через 11.066669817361111 часов
+2026/03/26 12:56:00 scheduler.go:23: Фоновые задачи (отзывы и подписки) запущены
+2026/03/26 12:56:01 booking.go:36: ✅ Создано слотов: 0
+2026/03/26 12:56:01 main.go:148: ✅ Слоты на 21 день созданы
+2026/03/26 12:56:01 main.go:164: ✅ Бот запущен! Имя: petSilentAlertBot
+2026/03/26 12:56:21 bot.go:351: 🔔 Callback received: select_service_manicure
+2026/03/26 12:56:21 sqlite.go:284: 📅 Запрашиваем слоты на 14 дней (VIP: false)
+2026/03/26 12:56:21 sqlite.go:301: 📅 Найдено свободных слотов: 181
+2026/03/26 12:56:23 bot.go:351: 🔔 Callback received: select_date_manicure_2026-03-26
+2026/03/26 12:56:23 bot.go:883: ⏰ showTimes: serviceType=manicure, dateStr=2026-03-26
+2026/03/26 12:56:24 bot.go:351: 🔔 Callback received: book_slot_manicure_2
+2026/03/26 12:56:30 bot.go:999: 🔍 isPortfolioAddActive: admin_id=7174341424, active=0, err=sql: no rows in result set
+2026/03/26 12:56:32 bot.go:351: 🔔 Callback received: admin_confirm_prepayment_3
+2026/03/26 12:56:38 bot.go:336: Ошибка отправки портфолио: Bad Request: failed to send message #2 with the error message "WEBPAGE_MEDIA_EMPTY"
+2026/03/26 12:56:50 bot.go:351: 🔔 Callback received: view_finance
+2026/03/26 12:56:58 bot.go:351: 🔔 Callback received: admin_elite_list
+2026/03/26 12:57:07 bot.go:999: 🔍 isPortfolioAddActive: admin_id=7174341424, active=0, err=sql: no rows in result set
+2026/03/26 12:57:09 bot.go:351: 🔔 Callback received: admin_confirm_subscription_4
